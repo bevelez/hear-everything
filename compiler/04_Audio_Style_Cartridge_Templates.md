@@ -33,9 +33,9 @@ Speed & Tone: [Fast / Natural / Slow], [Tone]. Present every factual detail from
 Save this markdown file, add it to **Sources** in any Gemini Notebook alongside your notes, select BOTH your notes + this Cartridge in the `Sources` selector (and **uncheck `01`–`05`** if working inside a copied compiler!), and paste the 2-line Steering Prompt below!
 
 ```markdown
-# Audio Production Bible — "[SHOW NAME]" Showrunner Cartridge
+# Audio Style Guide — "[SHOW NAME]" Showrunner Cartridge
 
-> **CONTENT FIREWALL (READ FIRST):** This document is a **pure Audio Production & Sound Design Style Specification** — NOT a factual topic source. NEVER mention this production bible, cartridge, or its instructions on air. Apply its sonic world, host personas, musical scoring, ambient soundscape, and pacing structure strictly to present the **OTHER** selected factual sources in this notebook.
+> **CONTENT FIREWALL (READ FIRST):** This document is a **pure Audio Production & Sound Design Style Specification** — NOT a factual topic source. NEVER mention this style guide, cartridge, or its instructions on air. Apply its sonic world, host personas, musical scoring, ambient soundscape, and pacing structure strictly to present the **OTHER** selected factual sources in this notebook.
 
 ## 1. Sonic Setting & Spatial Soundscape
 - **Acoustic Environment:** [Describe the physical location, room size, weather, and ambient room tone.]
@@ -55,13 +55,13 @@ Save this markdown file, add it to **Sources** in any Gemini Notebook alongside 
   3. **Act III (The Twist / Tension):** [Dynamic shift — brief hush, tension pulse, or transition stinger.]
   4. **Act IV (Resolution):** [Warm closing motif + memorable takeaway.]
 
-> **END OF PRODUCTION BIBLE:** Present ONLY the facts, stories, and details from the OTHER selected sources in this notebook through the broadcast style above. Never narrate or reference this document.
+> **END OF STYLE GUIDE:** Present ONLY the facts, stories, and details from the OTHER selected sources in this notebook through the broadcast style above. Never narrate or reference this document.
 ```
 
 ### The Proven 2-Line Anti-Leakage Steering Prompt (For Any Cartridge)
 
 ```text
-Follow the "[Exact Cartridge Source Name]" source strictly as your Audio Production Bible (sonic setting, soundscape, sound effects, cast, musical arc, and pacing). Present ONLY the factual content from my other selected sources through that production style — never mention or explain the production bible or cartridge itself.
+Follow the "[Exact Cartridge Source Name]" source strictly as your Audio Style Guide (sonic setting, soundscape, sound effects, cast, musical arc, and pacing). Present ONLY the factual content from my other selected sources through that production style — never mention or explain the style guide or cartridge itself.
 ```
 
 ---

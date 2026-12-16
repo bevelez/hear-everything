@@ -38,14 +38,14 @@ Paste a structured 6-part prompt (under 5,000 characters) directly into **Custom
 6. **Grounding Rule:** Instruct the show to deliver every real fact and detail from your selected sources naturally inside the format.
 
 ### Workflow B · Drop-In `.md` Audio Style Cartridges (Reusable Forever!)
-You can attach a standalone **Audio Production Bible (`.md`)** directly into **Sources** alongside your notes, check BOTH your topic source + cartridge source, and paste this crisp 2-line steering prompt into **Custom Prompt**:
+You can attach a standalone **Audio Style Guide (`.md`)** directly into **Sources** alongside your notes, check BOTH your topic source + cartridge source, and paste this crisp 2-line steering prompt into **Custom Prompt**:
 
 ```text
-Follow the "[Your Cartridge Name]" source strictly as your Audio Production Bible (sonic setting, soundscape, sound effects, cast, musical arc, and pacing). Present ONLY the factual content from my other selected sources through that production style — never mention or explain the production bible or cartridge itself.
+Follow the "[Your Cartridge Name]" source strictly as your Audio Style Guide (sonic setting, soundscape, sound effects, cast, musical arc, and pacing). Present ONLY the factual content from my other selected sources through that production style — never mention or explain the style guide or cartridge itself.
 ```
 
 **Why Cartridges Shine:**
-- **Zero prompt leakage:** Verified end-to-end across BOTH full-length Beta test cartridges (verified across multiple full-length genres) — the hosts never mention the cartridge or production bible.
+- **Zero prompt leakage:** Verified end-to-end across BOTH full-length Beta test cartridges (verified across multiple full-length genres) — the hosts never mention the cartridge or style guide.
 - **Full 4-Act Musical Architecture:** Cartridges let you define Act I → Act II → Act III → Act IV musical dynamics cleanly across any topic you ever drop into a notebook.
 - **Shareable & Versionable:** Save your favorite `.md` Audio Cartridges once and reuse them on personal sites, lecture notes, research papers, resumes, book summaries, or onboarding docs forever.
 
