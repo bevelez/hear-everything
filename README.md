@@ -26,7 +26,7 @@ Everything in this repository is completely **topic-agnostic**, so you can drop 
 
 ## Live Library & Launch Films
 
-Explore **131 full-length Audio Worlds** (every single one backed by a live Gemini Notebook receipt!) plus **4 Launch Films** (`We Gave It a Toaster Manual`, `Any Source, Any World`, `Leave the Hum On`, and `Site Showcase`) at **[bevelez.ai/hear-everything](https://bevelez.ai/hear-everything/)**:
+Explore **133 full-length Audio Worlds** (every single one backed by a live Gemini Notebook receipt!) plus **4 Launch Films** (`We Gave It a Toaster Manual`, `Any Source, Any World`, `Leave the Hum On`, and `Site Showcase`) at **[bevelez.ai/hear-everything](https://bevelez.ai/hear-everything/)**:
 
 - **Featured Worlds** — Stand-up club pasta physics, Walt's one-take night tour, pure-voice courtroom drama, and Madrid twilight guitar
 - **One Page, Many Worlds** — One toaster manual page spun 9 ways, one airline safety card spun 8 ways, and one caffeine note spun 8 ways
@@ -47,6 +47,7 @@ Explore **131 full-length Audio Worlds** (every single one backed by a live Gemi
 - **10 · One-Take On-Location Night Tour — *Leave the Hum On*:** [`worlds/10_walts_note_leave_the_hum_on.md`](worlds/10_walts_note_leave_the_hum_on.md) *(sample source: [`demo_topics/10_walts_night_shift_note.md`](demo_topics/10_walts_night_shift_note.md))*
 - **11 · One Page, Eight Worlds — Airline Safety Card Pack:** [`worlds/11_safety_card_8_worlds.md`](worlds/11_safety_card_8_worlds.md) *(sample source: [`demo_topics/11_passenger_safety_card.md`](demo_topics/11_passenger_safety_card.md))*
 - **12 · Japanese Shonen Anime — Final Exam Boss Battle (`日本語`):** [`worlds/12_japanese_anime_exam_battle.md`](worlds/12_japanese_anime_exam_battle.md) *(sample source: [`demo_topics/12_final_exam_boss_battle.md`](demo_topics/12_final_exam_boss_battle.md))*
+- **13 · Spanish Telenovela — 2 AM Final Exam Melodrama (`Español`):** [`worlds/13_spanish_telenovela_drama.md`](worlds/13_spanish_telenovela_drama.md) *(sample source: [`demo_topics/12_final_exam_boss_battle.md`](demo_topics/12_final_exam_boss_battle.md))*
 
 ---
 
@@ -72,8 +73,8 @@ Once your show finishes inside Gemini Notebook Studio, open **the three-dot menu
 
 ```text
 hear-everything/
-├── worlds/          # 12 topic-agnostic drop-in .md Audio World Cartridges & multi-world packs
-├── compiler/        # Full Show Compiler playbook (00 custom instructions + 01–05 docs)
+├── worlds/          # 13 topic-agnostic drop-in .md Audio World Cartridges & multi-world packs
+├── compiler/        # Full Show Compiler playbook (00 custom instructions + 01–06 docs)
 ├── demo_topics/     # 12 sample 1-page sources used across the library and launch films
 └── assets/          # Hero artwork & world covers
 ```
